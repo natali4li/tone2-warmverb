@@ -62,3 +62,4 @@ Set the filter section before you touch decay time, every single time. It is the
 Tone2 Warmverb is a product of Tone2. Product names and trademarks belong to their respective owners. This page is an independent interview style write up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:91ce3fcc34 -->
+
